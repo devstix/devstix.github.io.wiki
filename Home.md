@@ -30,8 +30,7 @@ npm install gh-pages --save-dev
 ```
 
 5. Add git remote and setup a `dev` branch for development
-
-````
+```
 git remote add origin git@github.com:{username}/{username}.github.io.git
 git checkout -b dev
 git push -u origin dev
